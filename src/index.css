@@ -14,29 +14,36 @@
   html {
     scroll-behavior: smooth;
   }
+
   body {
     font-family: 'Inter', sans-serif;
     background-color: #FAF7F2;
     color: #2C1810;
   }
-  h1, h2, h3 {
+
+  h1,
+  h2,
+  h3 {
     font-family: 'Playfair Display', serif;
   }
 }
 
 @layer components {
   .hero-bg {
-    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format&fit=crop');
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format&fit=crop');
     background-size: cover;
     background-position: center;
   }
+
   .product-card:hover {
     transform: translateY(-5px);
     transition: all 0.3s ease;
   }
+
   .category-card {
     transition: all 0.2s ease;
   }
+
   .category-card:hover {
     background-color: #EBD9C3;
   }

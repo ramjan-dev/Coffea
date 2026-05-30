@@ -111,6 +111,62 @@
       "price": "Rs. 320",
       "img": "/images/iced_vanilla_latte.png",
       "desc": "Blended iced coffee drink."
+    },
+    {
+      "id": 17,
+      "name": "Turkish Coffee",
+      "price": "Rs. 160",
+      "img": "https://images.unsplash.com/photo-1524350876685-274059332603?auto=format&fit=crop&w=500&q=60",
+      "desc": "Rich, unfiltered coffee brewed in a cezve."
+    },
+    {
+      "id": 18,
+      "name": "Vienna Coffee",
+      "price": "Rs. 290",
+      "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=60",
+      "desc": "Strong coffee topped with whipped cream."
+    },
+    {
+      "id": 19,
+      "name": "Dalgona Coffee",
+      "price": "Rs. 260",
+      "img": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=60",
+      "desc": "Whipped coffee foam over cold milk."
+    },
+    {
+      "id": 20,
+      "name": "Café Au Lait",
+      "price": "Rs. 230",
+      "img": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=500&q=60",
+      "desc": "Brewed coffee with steamed milk."
+    },
+    {
+      "id": 21,
+      "name": "Ristretto",
+      "price": "Rs. 170",
+      "img": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=500&q=60",
+      "desc": "Short, concentrated espresso shot."
+    },
+    {
+      "id": 22,
+      "name": "Hazelnut Latte",
+      "price": "Rs. 310",
+      "img": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=60",
+      "desc": "Espresso with hazelnut syrup and milk."
+    },
+    {
+      "id": 23,
+      "name": "Pumpkin Spice Latte",
+      "price": "Rs. 340",
+      "img": "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=500&q=60",
+      "desc": "Warm spiced coffee with pumpkin flavor."
+    },
+    {
+      "id": 24,
+      "name": "Matcha Latte",
+      "price": "Rs. 300",
+      "img": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=500&q=60",
+      "desc": "Smooth matcha green tea with steamed milk."
     }
   ],
   "desserts": [
@@ -225,6 +281,62 @@
       "price": "Rs. 190",
       "img": "/images/cinnamon_roll.png",
       "desc": "Fluffy pancakes stacked high."
+    },
+    {
+      "id": 17,
+      "name": "Chocolate Eclair",
+      "price": "Rs. 170",
+      "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=60",
+      "desc": "Choux pastry filled with cream and chocolate."
+    },
+    {
+      "id": 18,
+      "name": "Panna Cotta",
+      "price": "Rs. 210",
+      "img": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=500&q=60",
+      "desc": "Silky Italian cream dessert with berry sauce."
+    },
+    {
+      "id": 19,
+      "name": "Caramel Flan",
+      "price": "Rs. 180",
+      "img": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=500&q=60",
+      "desc": "Smooth custard with caramel topping."
+    },
+    {
+      "id": 20,
+      "name": "Lemon Tart",
+      "price": "Rs. 195",
+      "img": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=500&q=60",
+      "desc": "Tangy lemon curd in a buttery pastry shell."
+    },
+    {
+      "id": 21,
+      "name": "Strawberry Shortcake",
+      "price": "Rs. 230",
+      "img": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=500&q=60",
+      "desc": "Light sponge cake with fresh strawberries and cream."
+    },
+    {
+      "id": 22,
+      "name": "Churros",
+      "price": "Rs. 140",
+      "img": "https://images.unsplash.com/photo-1579992357154-faf4bde95b3d?auto=format&fit=crop&w=500&q=60",
+      "desc": "Crispy fried dough dusted with cinnamon sugar."
+    },
+    {
+      "id": 23,
+      "name": "Mochi Ice Cream",
+      "price": "Rs. 260",
+      "img": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=500&q=60",
+      "desc": "Soft rice cake filled with ice cream."
+    },
+    {
+      "id": 24,
+      "name": "Creme Brulee",
+      "price": "Rs. 280",
+      "img": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=500&q=60",
+      "desc": "Classic French vanilla custard with caramelized sugar."
     }
   ]
 }

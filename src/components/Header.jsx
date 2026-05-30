@@ -4,7 +4,8 @@ export default function Header() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [products, setProducts] = useState([]);
-  
+  const [scrolled, setScrolled] = useState(false);
+
   // Fetch all products for searching
   useEffect(() => {
     fetch('/products.json')
@@ -15,17 +16,33 @@ export default function Header() {
       .catch(err => console.error("Error fetching for search:", err));
   }, []);
 
-  const filteredProducts = searchQuery.trim() === '' 
-    ? [] 
+  // Sticky header on scroll
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 60);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const filteredProducts = searchQuery.trim() === ''
+    ? []
     : products.filter(p => p.name.toLowerCase().includes(searchQuery.toLowerCase()));
 
   return (
-    <header className="absolute top-0 left-0 w-full z-50 px-6 py-4 lg:px-20" data-purpose="site-navigation">
+    <header
+      className={`fixed top-0 left-0 w-full z-50 px-6 py-4 lg:px-20 transition-all duration-300 ${
+        scrolled
+          ? 'bg-coffee-dark/95 backdrop-blur-md shadow-lg'
+          : 'bg-transparent'
+      }`}
+      data-purpose="site-navigation"
+    >
       <nav className="flex items-center justify-between relative">
         <div className="text-white text-2xl font-serif font-bold italic" data-purpose="logo">
           coffea
         </div>
-        
+
         <div className="hidden md:flex items-center space-x-8 text-white text-sm font-medium uppercase tracking-wider">
           <a className="hover:text-coffee-accent transition" href="#home">Home</a>
           <a className="hover:text-coffee-accent transition" href="#coffee">Coffee</a>
@@ -34,19 +51,19 @@ export default function Header() {
           <a className="hover:text-coffee-accent transition" href="#about">About</a>
           <a className="hover:text-coffee-accent transition" href="#">Login</a>
         </div>
-        
+
         <div className="flex items-center relative">
-          <button 
+          <button
             onClick={() => setIsSearchOpen(!isSearchOpen)}
             className="text-white p-2 bg-white/20 rounded-full hover:bg-white/40 transition"
           >
-            <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
             </svg>
           </button>
 
           {isSearchOpen && (
-            <div className="absolute top-full right-0 mt-2 w-72 bg-white rounded-xl shadow-2xl p-4 animate-fade-in text-coffee-dark border border-coffee-cream/50">
+            <div className="absolute top-full right-0 mt-2 w-72 bg-white rounded-xl shadow-2xl p-4 text-coffee-dark border border-coffee-cream/50">
               <div className="relative">
                 <input
                   type="text"
