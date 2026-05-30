@@ -1,0 +1,230 @@
+{
+  "coffees": [
+    {
+      "id": 1,
+      "name": "Lungo Coffee",
+      "price": "Rs. 200",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuAy20jkvA4UvsE9b-OdzbWiJnQEa7r7MF4_3m7WXqmShAL9pnRKbTYpjofa-7HY4GzDfnQqe8fQo3u_Rv6ZLPcpfD_kSQqWHpF_HypPnNMzvvZj5kxLRRChXb0fl4XLzAfOYO4Y7qHtiSRF9h7dNZMfez40flrFsVXF3qUJwyWYDsZlL_aLn7B59ZOoeU22pLW9EJ1lkGQB0taa8_ucBWWehO3yASboFo7BgOqZkYJxuixR7EVnvOnkFft6woVcJIlZh9aOGdOVhCc",
+      "desc": "A larger, richer espresso shot."
+    },
+    {
+      "id": 2,
+      "name": "Americano",
+      "price": "Rs. 180",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuBzLg1mcvCFH8_JHo2kuWzeFX4qtC9T7b6sXP3VynbHZrJ2cYSzVCtLXvCxIyD4NArB9HP7tSEzRaZPZJkyTRLjwAqRUz-0W0m_-O-qWW5ReB559qfNoTIvuRoI3p7kNWkLvgkunV4EzddEU9Eo-7TUxqr4E8BDl2qaHsFtz-pZ4ikYDkZ8cHYVgrmIkWlgqUul2Gsv6YKAcWlC3olr-Y1LQemJ407LaRz6_VP31Cp_IgzebwizcOgDGdXXuw3BWhWtBrbc0ziF52c",
+      "desc": "Classic espresso with hot water."
+    },
+    {
+      "id": 3,
+      "name": "Cappuccino",
+      "price": "Rs. 250",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuD2zo-emseL1qPg4B34Bx9eOoSPb7NL9TiGtZC9oK5V6h3gnqOAsjdp8V-Qky_HsNVaI1cHsZTaNwObC2zoA2J_X0PS_sFr61i4g5OKn_9yhoAVjJ1aOI7tYYsww9E-WfqYINIXGcOGeNxTxhx6B4GmMIMnzxd7cws965Q674cgqUQ5BphdnxaixdwkythooR5ENZA9_Vq8EzkS8zq2wPxW3Q26Cr341rK4yjopNSyjRkTd3Mke3GxNuDNeyM2Dy7I9yyR6iE-wEZQ",
+      "desc": "Equal parts espresso, steamed milk, and foam."
+    },
+    {
+      "id": 4,
+      "name": "Caramel Macchiato",
+      "price": "Rs. 300",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuAAGHTsudCt8fbooCuaa9RTfCyMpCMQpi7ayBpIQylDd29NqXIPqlrGbqh27wvwv4MmYapBa7dSyBf011U4Ngl0JjzBXlLXDvC4FBPKXBzkNg-IVqJb5RBuy1ha8x4x2B3dxujJAZYsemg_KrgBpkrr371Yru5nGiM5scdLsnMHsb6QeS4XezI-BvvU8HSF8_OmWns6Iqmr7gLumso1P9r6sUPzQN4nRE_uA9kN1HAjnFvU47MPEJZxfQ6uckWoAsyk3zGZSauFmsk",
+      "desc": "Vanilla, milk, espresso and caramel."
+    },
+    {
+      "id": 5,
+      "name": "Mocha Latte",
+      "price": "Rs. 320",
+      "img": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=60",
+      "desc": "Espresso mixed with chocolate and milk."
+    },
+    {
+      "id": 6,
+      "name": "Iced Vanilla Latte",
+      "price": "Rs. 280",
+      "img": "/images/iced_vanilla_latte.png",
+      "desc": "Chilled espresso with vanilla syrup."
+    },
+    {
+      "id": 7,
+      "name": "Flat White",
+      "price": "Rs. 260",
+      "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=60",
+      "desc": "Smooth espresso with microfoam."
+    },
+    {
+      "id": 8,
+      "name": "Nitro Cold Brew",
+      "price": "Rs. 350",
+      "img": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=60",
+      "desc": "Cold brew infused with nitrogen."
+    },
+    {
+      "id": 9,
+      "name": "Espresso",
+      "price": "Rs. 150",
+      "img": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=500&q=60",
+      "desc": "A strong, concentrated shot of coffee."
+    },
+    {
+      "id": 10,
+      "name": "Irish Coffee",
+      "price": "Rs. 400",
+      "img": "https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=500&q=60",
+      "desc": "Coffee with whiskey and cream."
+    },
+    {
+      "id": 11,
+      "name": "Affogato",
+      "price": "Rs. 220",
+      "img": "https://images.unsplash.com/photo-1579992357154-faf4bde95b3d?auto=format&fit=crop&w=500&q=60",
+      "desc": "Espresso poured over vanilla ice cream."
+    },
+    {
+      "id": 12,
+      "name": "Macchiato",
+      "price": "Rs. 190",
+      "img": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=500&q=60",
+      "desc": "Espresso stained with a dash of milk."
+    },
+    {
+      "id": 13,
+      "name": "Cortado",
+      "price": "Rs. 210",
+      "img": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=500&q=60",
+      "desc": "Espresso mixed with a roughly equal amount of warm milk."
+    },
+    {
+      "id": 14,
+      "name": "Latte Macchiato",
+      "price": "Rs. 240",
+      "img": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=60",
+      "desc": "Steamed milk with a shot of espresso."
+    },
+    {
+      "id": 15,
+      "name": "Cold Brew",
+      "price": "Rs. 280",
+      "img": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=60",
+      "desc": "Slow-steeped cold coffee."
+    },
+    {
+      "id": 16,
+      "name": "Frappuccino",
+      "price": "Rs. 320",
+      "img": "/images/iced_vanilla_latte.png",
+      "desc": "Blended iced coffee drink."
+    }
+  ],
+  "desserts": [
+    {
+      "id": 1,
+      "name": "Chocolate Cake",
+      "price": "Rs. 150",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuBsrx2klDxSb-rU4Ky20AegxDFB9n4d0dUOb5YYbNAcyEh085BxXYujvJo4dufvxfJP13POVLt1vOkfGUwreJrP_boBXedGCCF3haP9A3-2_EG4x5egUQrSWoP0EIxeS3sfnHeriFjAiKTODEBeveeOJDB60UuxcgqeufFp7hbPY6EyzyBIQwagZxtLMGJQpDUZEEtC-iQt1V4QjjxJMU2_c-iKVAS737fsGQ7Fa9DkKKes2Ayv3lVeX629YALERvh_XHGR4BXtx9w",
+      "desc": "Delicious homemade treat."
+    },
+    {
+      "id": 2,
+      "name": "Donut Glaze",
+      "price": "Rs. 100",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuBUR_W5MOokH5GW9QMNe9nohRC98WseGd9aBI3XtbCoRLa0D8zxzMs-UOXFcCtFf7iKHebFnt8DPYmKXABnKGFaW5v1uRK9O53V_mtLkAhMA3iEXVvaRot3xa1oDk_WD9EmNuQMt4gHMmUbXO7Q2qDce3x1nal0QLmGJ_GwChfOwzmkniim-OiNLjmpYp3KuQtEncclwAdLhGiXUV243gllQuH8xk4cjDGRwBkCP9T7J3vUEZ2NCXsYQdQMnWJbGCBJqPDYbwNFUEo",
+      "desc": "Sweet and fluffy glazed donut."
+    },
+    {
+      "id": 3,
+      "name": "Mousse Cup",
+      "price": "Rs. 180",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuCuJnfwYhmo5khyv23vWdPU_exGCTp5zpHfLuxb0WmGmx5nD6HsQ_22Ev7XM0NiIHL5IW4VJte1RE9RV0pjDmO8kTIY9jOth4vHIvwH4B6WQnJ-yxoPE2bIQnp6G5kZamuDSN_bj7ZS3_xEjGmW4uw5zm04n5zW36_XYH4aFICzhaIu8e-zYpvSdRkqVLarAGRfmIMF0-SMiEfx9swsKtPx3a7mZ46m0SjSI7mc0V4ZygumzfvyQ2LHbCDn6c6cHig68nty535TnUE",
+      "desc": "Rich chocolate mousse."
+    },
+    {
+      "id": 4,
+      "name": "Cupcake Berry",
+      "price": "Rs. 120",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuDsywpTQs9WIgtylx7SZrSOVifVxTZg7utBBm_OpZz2g2D0mthrY2n4lGNgQmnq--gKVaypXhJwFVzz_lR9GD1a_RgdyjH_djFDSlguBRwNidgq5VDKMTHOVaK9HAy_CEDKlgXzw7ZdcU86aNCc8CdB4q6ybgpFxrS3rIaD1sRg2f_wwhEOW9i7a8XbQ4PkTbJlZNjRgfJ8nTrr7YAhIjUfLzee16bXuOgmikUK1eCmsXQMmABzXIs1yTGwqB-vquhnrbbf5Vw15BQ",
+      "desc": "Vanilla cupcake with berry frosting."
+    },
+    {
+      "id": 5,
+      "name": "Cheesecake",
+      "price": "Rs. 220",
+      "img": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=500&q=60",
+      "desc": "Classic New York style."
+    },
+    {
+      "id": 6,
+      "name": "Macarons",
+      "price": "Rs. 180",
+      "img": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=500&q=60",
+      "desc": "Assorted French macarons."
+    },
+    {
+      "id": 7,
+      "name": "Tiramisu",
+      "price": "Rs. 250",
+      "img": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=500&q=60",
+      "desc": "Coffee-flavored Italian dessert."
+    },
+    {
+      "id": 8,
+      "name": "Fruit Tart",
+      "price": "Rs. 200",
+      "img": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=500&q=60",
+      "desc": "Fresh fruits on pastry cream."
+    },
+    {
+      "id": 9,
+      "name": "Red Velvet Cake",
+      "price": "Rs. 250",
+      "img": "https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?auto=format&fit=crop&w=500&q=60",
+      "desc": "Classic red velvet with cream cheese."
+    },
+    {
+      "id": 10,
+      "name": "Brownie",
+      "price": "Rs. 100",
+      "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=60",
+      "desc": "Fudgy chocolate brownie."
+    },
+    {
+      "id": 11,
+      "name": "Cinnamon Roll",
+      "price": "Rs. 130",
+      "img": "/images/cinnamon_roll.png",
+      "desc": "Warm pastry with cinnamon and icing."
+    },
+    {
+      "id": 12,
+      "name": "Croissant",
+      "price": "Rs. 150",
+      "img": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=60",
+      "desc": "Buttery, flaky French pastry."
+    },
+    {
+      "id": 13,
+      "name": "Blueberry Muffin",
+      "price": "Rs. 140",
+      "img": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=60",
+      "desc": "Freshly baked muffin with blueberries."
+    },
+    {
+      "id": 14,
+      "name": "Apple Pie",
+      "price": "Rs. 200",
+      "img": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=500&q=60",
+      "desc": "Classic homemade apple pie."
+    },
+    {
+      "id": 15,
+      "name": "Waffles",
+      "price": "Rs. 220",
+      "img": "https://lh3.googleusercontent.com/aida-public/AB6AXuBsrx2klDxSb-rU4Ky20AegxDFB9n4d0dUOb5YYbNAcyEh085BxXYujvJo4dufvxfJP13POVLt1vOkfGUwreJrP_boBXedGCCF3haP9A3-2_EG4x5egUQrSWoP0EIxeS3sfnHeriFjAiKTODEBeveeOJDB60UuxcgqeufFp7hbPY6EyzyBIQwagZxtLMGJQpDUZEEtC-iQt1V4QjjxJMU2_c-iKVAS737fsGQ7Fa9DkKKes2Ayv3lVeX629YALERvh_XHGR4BXtx9w",
+      "desc": "Crispy waffles with maple syrup."
+    },
+    {
+      "id": 16,
+      "name": "Pancakes",
+      "price": "Rs. 190",
+      "img": "/images/cinnamon_roll.png",
+      "desc": "Fluffy pancakes stacked high."
+    }
+  ]
+}
